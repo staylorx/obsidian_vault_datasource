@@ -13,7 +13,7 @@ Open and pending items only. Decisions that have been made, and what shipped, go
 - Malformed frontmatter fails silently; the parser swallows the parse error and reports no failure.
 - File-type detection lists are duplicated in three places, so adding a type means three hand-synced edits.
 - `test/benchmark_test.dart` asserts with `expect()` while all other test files assert with shouldly.
-- `example/*.dart` carry blanket `avoid_print` suppresses and are exercised by no test or CI.
+- `example/*.dart` carry blanket `avoid_print` suppresses and are exercised by no test and no gate.
 - The benchmark suite asserts wall-clock budgets with no warm-up, so it is machine-dependent.
 
 ## Deviations from the dart-flutter-bible
